@@ -1,4 +1,4 @@
-const REVISION='v02-2026-12-08-equal-insets';
+const REVISION='v02-2026-12-08-carousel-refined';
 const safeStorage={get(k){try{return localStorage.getItem(k)||''}catch{return ''}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
 let backend;
 async function connect(){
