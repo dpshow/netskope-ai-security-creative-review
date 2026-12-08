@@ -3,7 +3,7 @@
 Creative review gallery, version 02. All artwork is 1080 × 1080 px.
 
 ## Live review
-https://FelipeArt22.github.io/netskope-ai-security-creative-review/
+https://dpshow.github.io/netskope-ai-security-creative-review/
 
 ## Updates
 GitHub Pages publishes the `docs` directory from the `main` branch. Changes pushed to main automatically trigger a new deployment. An open review page checks for a new deployed version every 15 seconds and reloads when one is available. GitHub deployment time still applies.
