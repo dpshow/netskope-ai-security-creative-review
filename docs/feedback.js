@@ -34,4 +34,4 @@ function attach(container,piece){
  });
 }
 document.querySelectorAll('figure').forEach(fig=>{const button=fig.querySelector('[data-image]');const match=button?.dataset.image?.match(/(NS\d{5}-\d{2})\.png/);if(match)attach(fig,match[1]);});
-const video=document.querySelector('.video-layout');if(video){const target=node('div','video-feedback');video.after(target);attach(target,'NS14311-video');}
+document.querySelectorAll('.video-layout').forEach(video=>{const target=node('div','video-feedback');video.after(target);attach(target,video.dataset.feedbackId||'NS14311-video');});
